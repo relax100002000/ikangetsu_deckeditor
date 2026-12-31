@@ -42,5 +42,8 @@
 東方如何月 © テレピン1000ml　東方Project © 上海アリス幻樂団
 
 ## Release note
+20261231 v1.01
+1. search/：牌組面板新增「刪除」按鈕，可刪除已儲存的牌組（與 deckeditor 主頁共用）
+
 20261230 v1.00
 1. First release.
